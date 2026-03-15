@@ -12,6 +12,9 @@ const eslintConfig = defineConfig([
     "out/**",
     "build/**",
     "next-env.d.ts",
+
+    // Ignore build artifacts from the NestJS backend
+    "server/dist/**",
   ]),
 ]);
 
